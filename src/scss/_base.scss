@@ -1,0 +1,22 @@
+*,
+*::before,
+*:after {
+  box-sizing: border-box;
+}
+
+button {
+  @include button-style();
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+body {
+  overflow-x: hidden;
+  margin: 0;
+}
+
+.services-page {
+  position: relative;
+}

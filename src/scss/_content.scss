@@ -1,0 +1,348 @@
+.services-page__main {
+  background-color: $background-color;
+  margin: 0;
+}
+
+.service-page__section-header {
+  display: flex;
+  @include ttlakes();
+  @include def-padding();
+  font-weight: 700;
+  font-size: 28px;
+  position: relative;
+
+  &::before {
+    position: absolute;
+    content: '';
+    background-color: $pseudo-color;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    width: 4px;
+    height: 40px;
+    transform: translateX(-16px);
+  }
+}
+
+.section-header__buttons {
+  display: none;
+}
+
+.services-page__section-swiper {
+  padding: 0 16px;
+}
+
+.swiper1 {
+  width: 100%;
+
+  .swiper-slide {
+    width: auto;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'TTLakes', Arial, sans-serif;
+    color: $gray-text-color;
+    padding: 8px;
+  }
+
+  .active {
+    border: $header-bottom-color solid 2px;
+    border-radius: 6px;
+    background-color: $header-background-color;
+  }
+}
+
+.services-page__welcome-text {
+  @include ttlakes();
+  @include def-padding();
+  font-weight: 400;
+  font-size: 14px;
+  margin-bottom: 16px;
+  max-height: 1000px;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+
+.cover {
+  max-height: calc(90px + 48px);
+}
+
+.services-page__welcome-img {
+  margin: 16px 0;
+
+  img {
+    width: 100%;
+  }
+}
+
+.services-page__read-more-block {
+  margin: 0 16px;
+  padding: 0px;
+  gap: 8px;
+}
+
+.services-page__read-more-button {
+  @include button-style();
+  @include ttlakes();
+  font-weight: 500;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+// Бренды
+.services-page__brands-section {
+  @include section-top-style();
+}
+
+.services-page__brands-header {
+  @include ttlakes();
+  font: {
+    weight: 400;
+    size: 16px;
+  }
+  @include section-header-style();
+}
+
+.swiper2 {
+  width: 100%;
+
+  .swiper-slide {
+    display: flex;
+    max-width: 270px;
+    max-height: 72px;
+    padding: 16px;
+    margin: 16px;
+    background-color: $header-background-color;
+    border: 1px solid $header-splitter-color;
+    border-radius: 16px;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .swiper-pagination {
+    position: static;
+  }
+
+  .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: $bullet-color;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: $bullet-active-color;
+  }
+}
+
+.show-all-brands {
+  padding-left: 24px;
+  @include button-style();
+  @include ttlakes();
+  font-weight: 500;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+// Ремонт техники
+.services-page__repair-list-section {
+  @include section-top-style();
+}
+
+.services-page_repair-list-section-header {
+  @include ttlakes();
+  font: {
+    weight: 400;
+    size: 16px;
+  }
+  @include section-header-style();
+}
+
+.swiper3 {
+  .swiper-slide {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    grid-template-rows: repeat(2, 50%);
+    gap: $gap;
+    margin: 16px;
+    padding: 16px;
+    height: 160px;
+    width: 240px;
+    border: 1px solid $header-splitter-color;
+    border-radius: 16px;
+    background-color: $header-background-color;
+
+    .slide-text {
+      grid-row-start: 1;
+      grid-column: 1/3;
+      @include ttlakes();
+      font: {
+        weight: 500;
+        size: 16px;
+      }
+      white-space: nowrap;
+    }
+
+    button {
+      grid-column-start: 2;
+      grid-row-start: 2;
+      align-self: end;
+      justify-self: end;
+      margin: 16px;
+    }
+  }
+
+  .swiper-pagination {
+    position: static;
+  }
+
+  .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: $bullet-color;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: $bullet-active-color;
+  }
+}
+
+.show-all-repair {
+  padding-left: 24px;
+  @include button-style();
+  @include ttlakes();
+  font-weight: 500;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+// Цены
+.services-page__prices-section {
+  @include section-top-style();
+}
+
+.services-page__prices-section-header {
+  @include ttlakes();
+  font: {
+    weight: 400;
+    size: 16px;
+  }
+  @include section-header-style();
+}
+
+.services-page__prices-table-header {
+  display: none;
+}
+
+.swiper4 {
+  .swiper-slide {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    grid-template-rows: repeat(3, 33%);
+    margin: 16px;
+    padding: 16px;
+    width: 260px;
+    height: 200px;
+    border: 1px solid $header-splitter-color;
+    border-radius: 16px;
+    background-color: $header-background-color;
+
+    .slide-section {
+      @include ttlakes();
+      font: {
+        weight: 500;
+        size: 14px;
+      }
+
+      .header {
+        color: $gray-text-color;
+      }
+
+      .text {
+        color: $default-black-color;
+      }
+
+      .order-button {
+        display: flex;
+        margin: 16px;
+        @include button-style();
+        background-color: $button-color;
+        color: $header-background-color;
+        @include ttlakes();
+        align-items: center;
+        justify-content: center;
+        border-radius: 16px;
+        font: {
+          weight: 700;
+          size: 12px;
+        }
+      }
+    }
+
+    .grid1 {
+      grid-row-start: 1;
+      grid-column: 1/3;
+    }
+
+    .grid2 {
+      grid-row-start: 2;
+      grid-column: 1/3;
+    }
+
+    .grid3 {
+      grid-row-start: 3;
+      grid-column-start: 1;
+    }
+
+    .grid4 {
+      grid-row-start: 3;
+      grid-column-start: 2;
+    }
+  }
+
+  .swiper-pagination {
+    position: static;
+  }
+
+  .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: $bullet-color;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: $bullet-active-color;
+  }
+}
+
+.services-page__price-disclaimer {
+  margin: 16px;
+  @include ttlakes();
+  font: {
+    weight: 400;
+    size: 14px;
+  }
+}
+
+.services-page__get-offer-button {
+  display: flex;
+  align-items: center;
+  margin-left: 16px;
+
+  .button-text {
+    white-space: nowrap;
+    @include ttlakes();
+    font: {
+      weight: 500;
+      size: 16px;
+    }
+  }
+}
+
+.swiper-slide.hidden {
+  display: none !important;
+}

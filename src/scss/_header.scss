@@ -1,0 +1,68 @@
+.service-page__header {
+  margin: 0;
+  width: 100%;
+  height: $header-hight;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @include def-padding();
+  background-color: $header-background-color;
+  border-bottom: 1px solid $header-bottom-color;
+}
+
+.burger-button {
+  @include button-style();
+  margin: 0;
+  padding: 0;
+}
+
+.header__icon {
+  margin: 0;
+  padding: 0;
+}
+
+.header-left {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__logo-icon {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.header__logo-icon::before {
+  margin: 0 16px;
+  @include splitter-size();
+  content: '';
+  background-color: $header-splitter-color;
+  display: none;
+}
+
+.header-right {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  &__first-half {
+    display: none;
+    justify-content: space-around;
+    align-items: center;
+    gap: $gap;
+  }
+
+  &__second-half {
+    @include header-icon-position();
+  }
+
+  &__second-half::before {
+    margin-left: 20px;
+    margin-right: 4px;
+    @include splitter-size();
+    content: '';
+    background-color: $header-splitter-color;
+  }
+}

@@ -1,0 +1,22 @@
+footer {
+  margin: 0;
+}
+
+.services-page__footer {
+  background-color: $background-color;
+  @include section-top-style();
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.services-page__footer-text {
+  padding-top: 16px;
+  @include ttlakes();
+  font: {
+    weight: 500;
+    size: 14px;
+  }
+  color: $gray-text-color;
+}
