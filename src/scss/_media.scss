@@ -102,10 +102,10 @@
       grid-template-columns: 3fr 1fr 1fr 1fr;
       grid-template-rows: 1fr;
 
-      .grid1 { grid-row: 1; grid-column: 1; }
-      .grid2 { grid-row: 1; grid-column: 2; }
-      .grid3 { grid-row: 1; grid-column: 3; }
-      .grid4 { grid-row: 1; grid-column: 4; }
+      .swiper-slide__name { grid-row: 1; grid-column: 1; }
+      .swiper-slide__price { grid-row: 1; grid-column: 2; }
+      .swiper-slide_time { grid-row: 1; grid-column: 3; }
+      .swiper-slide_action { grid-row: 1; grid-column: 4; }
     }
 
     .swiper-slide:last-child {
@@ -135,6 +135,14 @@
 
   .services-page__footer-text:last-child {
     text-align: right;
+  }
+
+  .show-all-brands{
+    display: block;
+  }
+
+  .show-all-repair{
+    display: block;
   }
 }
 

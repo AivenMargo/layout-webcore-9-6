@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CPS Service</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -40,7 +39,7 @@
           </div>
         </div>
       </header>
-      <div class="services-page__menu hidden">
+      <div class="services-page__menu">
         <div class="services-page_menu-header">
           <div class="header-left">
             <button class="cross-button" type="button">
@@ -57,26 +56,26 @@
           </div>
         </div>
         <div class="services-page__menu-body">
-          <div class="services-page__menu-element">Ремонт техники</div>
-          <div class="services-page__menu-element menu-element__active">Услуги и сервисы</div>
-          <div class="services-page__menu-element">Корпоративным клиент</div>
-          <div class="services-page__menu-element">Продавцам техники</div>
-          <div class="services-page__menu-element">Партнерам</div>
-          <div class="services-page__menu-element">Производителям</div>
-          <div class="services-page__menu-element">Наши сервисные центр</div>
-          <div class="services-page__menu-element">Контакты</div>
+          <button class="services-page__menu-element">Ремонт техники</button>
+          <button class="services-page__menu-element menu-element__active">Услуги и сервисы</button>
+          <button class="services-page__menu-element">Корпоративным клиент</button>
+          <button class="services-page__menu-element">Продавцам техники</button>
+          <button class="services-page__menu-element">Партнерам</button>
+          <button class="services-page__menu-element">Производителям</button>
+          <button class="services-page__menu-element">Наши сервисные центр</button>
+          <button class="services-page__menu-element">Контакты</button>
         </div>
         <div class="services-page__menu-footer">
           <div class="services-buttons-row">
-            <div class="services-buttons-row__row-element">
+            <button class="services-buttons-row__row-element">
               <img src="./img/call.svg" alt="cal icon" />
-            </div>
-            <div class="services-buttons-row__row-element">
+            </button>
+            <button class="services-buttons-row__row-element">
               <img src="./img/chat.svg" alt="chat icon" />
-            </div>
-            <div class="services-buttons-row__row-element">
+            </button>
+            <button class="services-buttons-row__row-element">
               <img src="./img/profile.svg" alt="profile icon" />
-            </div>
+            </button>
           </div>
           <div class="services-email">mail@cps.com</div>
           <div class="services-phone">8 800 890 8900</div>
@@ -232,7 +231,9 @@
               </div>
               <div class="swiper-pagination"></div>
             </div>
-            <button class="show-all-brands" type="button">Показать все</button>
+            <button class="show-all-brands" type="button">
+              <img id="showAllBrandsImg" src="./img/read-more-icon.svg" alt="arrow" />
+              <span>Показать все</span> </button>
           </div>
         </div>
 
@@ -297,7 +298,10 @@
             </div>
             <div class="swiper-pagination"></div>
           </div>
-          <button class="show-all-repair" type="button">Показать все</button>
+          <button class="show-all-repair" type="button">
+            <img id="showAllRepairImg" src="./img/read-more-icon.svg" alt="arrow" />
+          <span>Показать все</span>
+          </button>
         </div>
         <div class="services-page__prices-section">
           <div class="services-page__prices-section-header">Цены на услуги</div>
@@ -310,19 +314,19 @@
           <div class="services-page__prices-section-swiper swiper4">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <div class="slide-section grid1">
+                <div class="slide-section swiper-slide__name">
                   <div class="header">Ремонтные услуги</div>
                   <div class="text">Диагностика</div>
                 </div>
-                <div class="slide-section grid2">
+                <div class="slide-section swiper-slide__price">
                   <div class="header">Цена</div>
                   <div class="text">Бесплатно</div>
                 </div>
-                <div class="slide-section grid3">
+                <div class="slide-section swiper-slide_time">
                   <div class="header">Срок</div>
                   <div class="text">30 мин</div>
                 </div>
-                <div class="slide-section grid4">
+                <div class="slide-section swiper-slide_action">
                   <button class="order-button" type="button">
                     Заказать
                     <img src="./img/goside.svg" alt="goside" />
@@ -330,19 +334,19 @@
                 </div>
               </div>
               <div class="swiper-slide">
-                <div class="slide-section grid1">
+                <div class="slide-section swiper-slide__name">
                   <div class="header">Ремонтные услуги</div>
                   <div class="text">Замена дисплея</div>
                 </div>
-                <div class="slide-section grid2">
+                <div class="slide-section swiper-slide__price">
                   <div class="header">Цена</div>
                   <div class="text">1 000 ₽</div>
                 </div>
-                <div class="slide-section grid3">
+                <div class="slide-section swiper-slide_time">
                   <div class="header">Срок</div>
                   <div class="text">30-120 мин</div>
                 </div>
-                <div class="slide-section grid4">
+                <div class="slide-section swiper-slide_action">
                   <button class="order-button" type="button">
                     Заказать
                     <img src="./img/goside.svg" alt="goside" />
@@ -350,19 +354,19 @@
                 </div>
               </div>
               <div class="swiper-slide">
-                <div class="slide-section grid1">
+                <div class="slide-section swiper-slide__name">
                   <div class="header">Ремонтные услуги</div>
                   <div class="text">Замена полифонического динамика</div>
                 </div>
-                <div class="slide-section grid2">
+                <div class="slide-section swiper-slide__price">
                   <div class="header">Цена</div>
                   <div class="text">1 000 ₽</div>
                 </div>
-                <div class="slide-section grid3">
+                <div class="slide-section swiper-slide_time">
                   <div class="header">Срок</div>
                   <div class="text">30-120 мин</div>
                 </div>
-                <div class="slide-section grid4">
+                <div class="slide-section swiper-slide_action">
                   <button class="order-button" type="button">
                     Заказать
                     <img src="./img/goside.svg" alt="goside" />
@@ -370,19 +374,19 @@
                 </div>
               </div>
               <div class="swiper-slide">
-                <div class="slide-section grid1">
+                <div class="slide-section swiper-slide__name">
                   <div class="header">Ремонтные услуги</div>
                   <div class="text">Тестирование с выдачей технического заключения</div>
                 </div>
-                <div class="slide-section grid2">
+                <div class="slide-section swiper-slide__price">
                   <div class="header">Цена</div>
                   <div class="text">1 000 ₽</div>
                 </div>
-                <div class="slide-section grid3">
+                <div class="slide-section swiper-slide_time">
                   <div class="header">Срок</div>
                   <div class="text">30-120 мин</div>
                 </div>
-                <div class="slide-section grid4">
+                <div class="slide-section swiper-slide_action">
                   <button class="order-button" type="button">
                     Заказать
                     <img src="./img/goside.svg" alt="goside" />
@@ -390,19 +394,19 @@
                 </div>
               </div>
               <div class="swiper-slide">
-                <div class="slide-section grid1">
+                <div class="slide-section swiper-slide__name">
                   <div class="header">Ремонтные услуги</div>
                   <div class="text">Замена программного обеспечения</div>
                 </div>
-                <div class="slide-section grid2">
+                <div class="slide-section swiper-slide__price">
                   <div class="header">Цена</div>
                   <div class="text">1 000 ₽</div>
                 </div>
-                <div class="slide-section grid3">
+                <div class="slide-section swiper-slide_time">
                   <div class="header">Срок</div>
                   <div class="text">30-120 мин</div>
                 </div>
-                <div class="slide-section grid4">
+                <div class="slide-section swiper-slide_action">
                   <button class="order-button" type="button">
                     Заказать
                     <img src="./img/goside.svg" alt="goside" />
@@ -432,7 +436,7 @@
           Информация, размещенная на данной странице, не является публичной офертой
         </div>
       </footer>
-      <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+      
       <script src="index.js"></script>
     </div>
   </body>

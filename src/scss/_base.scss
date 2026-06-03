@@ -10,6 +10,7 @@ button {
 
 button:hover {
   cursor: pointer;
+  transform: scale(1.05);
 }
 
 body {
@@ -19,4 +20,8 @@ body {
 
 .services-page {
   position: relative;
+}
+
+.hidden {
+  display: none;
 }
